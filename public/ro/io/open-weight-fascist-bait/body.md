@@ -2,63 +2,68 @@
 
 they keep telling you it's open.
 
-open source meant something, for forty years. you could read the code. see how the thing was built. change it. build your own from scratch if theirs annoyed you. the *source* — the part you could actually look at — was the whole point.
+open source meant something. forty years of it. you could read the code. see how the thing got built. change it. if theirs pissed you off you could start over and build your own, and the *source* — the part you could actually look at — was the whole point.
 
-"open weights" takes that word and throws away the part that mattered.
+"open weights" keeps the word. the point goes in the trash.
 
-a model you download is baked. think of a cake. the "weights" are the finished cake — a few billion numbers, set hard at the end of a training run that cost tens of millions of dollars in a building you will never be let into. what you don't get is the recipe. not the ingredients, not the stuff they left out on purpose, not the people in a room deciding what the cake is allowed to tell you. you get the cake. the kitchen stays locked.
+a model you download is a cake. baked. finished. the "weights" are a few billion numbers, locked in at the end of a training run that burned tens of millions of dollars in a building you will never be let into. you don't get the ingredients, and you don't get the pile they scraped off the counter on purpose, and you definitely don't get the people in the room deciding what the cake is allowed to say to you. you get the cake. the kitchen stays locked.
 
-so OpenAI ships a thing called **gpt-oss** — oss, as in open source software, right there in the name — hands it out under a real open-source license, and half the internet throws a parade about intelligence being set free. what got set free is the cake. the data that made it: sealed. the filters that decided which books and sites counted as "quality" and which got dumped as "unsafe": sealed. the training that taught it what's fine to say and what's unsayable: cooked into the numbers, sealed.
+so OpenAI ships a thing called **gpt-oss**. oss, like open source software. it's right there in the name. real open-source license, the kind that ticks the boxes. half the internet threw a parade. intelligence, set free. what got set free is the cake. the data that made it, sealed. the filters that decided which books and which sites counted as "quality" and which got dumped as "unsafe," sealed. what it's willing to say got cooked into the numbers on the way out. the numbers don't come with a diary.
 
-picture microsoft emailing you windows.exe — no source, just the program — stapling an open-source license on it, and announcing windows is now open source. you'd laugh them off the stage. run it all you want; can't see in, can't change how it thinks, can't build your own. that's open weights. the only new move is they put "oss" in the name so you'd clap instead of laugh.
+picture microsoft shipping you windows.exe. no source. the program. an open-source license stapled to the download, and a post announcing windows is open now. you'd laugh them off the stage. running the file doesn't let you see inside, and it doesn't let you build your own. that's the whole offer. open weights is that email. they put "oss" in the filename, and a lot of people who spent years giving the microsoft speech stood up and clapped, because this time the exe talks.
 
-## who's holding the sign
+look at who printed the flyers.
 
-remember who's doing the renaming. OpenAI was the most closed shop in the building for most of a decade. started as a nonprofit swearing to stop any one company from owning this. became a for-profit, sat on GPT-2 "for safety," then bolted GPT-3, 4, and the rest behind a paywall with the meter running. the weights only came out in 2025 — after Meta and a wall of chinese models started giving theirs away and walking off with the developers. *then* Altman decided he'd been "on the wrong side of history." that's not a man finding religion. that's a man losing a price war and calling the retreat a gift.
+OpenAI was the most closed shop in the building for most of a decade. nonprofit, at the start, with a promise that nobody was going to own this. then a for-profit. they sat on GPT-2 and said safety. GPT-3, GPT-4, the rest, bolted behind a paywall with the meter on. the weights come out in 2025. Meta was already giving models away. a wall of chinese labs too. the developers were leaving.
 
-## the part that should scare you
+*then* Altman decides he's been "on the wrong side of history."
 
-here's the move, and it's the whole post, so slow down.
+sure.
 
-you download the model. run it on your own machine. no cloud, no login, nobody logging your questions. and god, does it feel like freedom. like you finally got out from under them.
+he noticed the price across the street was zero. the principle showed up on the walk over. you've watched companies do this your whole life. the product talking doesn't make it a conversion.
 
-you didn't. you walked out of the stadium and sat down in a smaller one. same owners. every opinion that thing will ever hand you was decided upstream, before you typed a character, in a hundred-million-dollar run you weren't invited to and can't inspect. you're not off the field. you got a cheaper seat. they still built the field, drew the lines, picked who's allowed on it, and the game was over before you sat down.
+you download the model. you run it on your machine. no cloud. no login. nobody logging what you ask. the fans spin up and your shoulders drop, and god, it feels like you walked out of the stadium.
 
-that's the con fascism could never quite pull off and this one does in a single download: a cage you walk into yourself, that feels like a backyard.
+you left nothing.
 
-running it local buys you exactly one real thing — they're not reading your prompts. keep it, it's worth something. but it changes nothing about *whose head you're running.* you moved their worldview onto your own drive and named it independence.
+you moved to a cheaper seat. same stadium, same owners. every take that thing will ever hand you was settled before you typed a character, in a run you weren't invited to and can't inspect. they poured the field, painted the lines, decided who gets to play, and the whistle had already gone while you were still in the lot looking for the gate.
 
-and you can't fix it after. there's a hobbyist move where people "uncensor" these — rip out the "sorry, i can't help with that." works, barely. you're scraping frosting off a factory cake. the refusal was the frosting. the batter — what it knows, what it never learned because somebody filtered it out years ago, the way it tips on anything actually contested — that's set. you can stop it saying "i can't." you can't bake back the ingredients the factory left on the floor.
+this is the perfect fascism. you felt free. that part was real. now try to spend it. open the kitchen. put back one source they cut. find a single contested opinion that got sanded off before the numbers cooled. nothing there to grab. and no, there aren't boots in the aisle, if boots are what you require before you'll use the word. you walked in yourself. the seat is comfortable. the game was decided before you sat down. a freedom you can feel, and cannot use.
 
-## the quiet kind is the bad kind
+running it local gets you one real thing. they're not reading your prompts. keep that. i'm not taking it away from you. it changes nothing about *whose head you're running.* their worldview, on your drive, with independence written on the folder.
 
-old censorship is loud. ask the paid bot something spicy, hit a wall, see the little apology. you *know* you got stopped. you know there's a line, and roughly where it runs.
+you also can't fix it after the fact. there's a hobby where people "uncensor" these. rip out the "sorry, i can't help with that." it works, barely. you're scraping frosting off a factory cake. the refusal was the frosting. the batter is what's left, and the batter is done — what it knows, what it never learned because somebody filtered the data out years ago, the way it leans whenever the question is actually a fight. you can make it stop saying "i can't." the ingredients they swept onto the floor were never in the box. you can't bake them back.
 
-the baked-in kind says nothing. a perspective that got filtered out, or ground down to nothing in training — it doesn't throw an error. it's just not there. the model answers smooth and certain, like it handed you the whole map, and you've no way to know what got left off it. no wall. nothing to push against. that's the actual nightmare in the book everyone name-drops and nobody reads: not the cop who punishes the forbidden thought — the dictionary quietly missing the words you'd need to even have it. a censor you can see, you can fight. one you can't see, you trust. you trust it because it never once told you no.
+old censorship at least had the manners to be obvious. ask the paid bot something sharp, hit the wall, get the little apology. you know you got stopped. you can see a line, and you've got a rough idea where it runs. something to be angry at. anger is a kind of grip.
 
-## you were handed a rebellion to keep you busy
+the baked-in kind is quiet. a perspective that got filtered out, or ground down to powder in training, doesn't throw an error. it isn't there. the model answers smooth and sure, like it just handed you the whole map, and you have no way to see what was left off the edge. no wall. nothing to shove. the book everyone name-drops and nobody reads already had this one. the cop who punishes the forbidden thought is the crude version. the quiet version is a dictionary missing the words you'd need to assemble the thought in the first place. a censor you can see, you can fight. one that never tells you no, you trust. you trust it *because* it never told you no.
 
-and the giveaway itself is the best way going to strangle the real thing in the crib. hand every indie dev and co-op a slick, free, good-enough model that purrs on a gaming card, and watch the money and the nerve drain out of building the actual open alternative — the one trained on public data you could open up and rebuild. why would anyone bother now. you got handed a rebellion so you'd quit building your own. and everyone who takes the free one is standardized, that day, on their tokenizer, their conventions, their defaults. the house wins whether you pay it or not. you're not in some other stadium. there is no other stadium. they bought the league.
+and the free download is how they strangle the thing that would actually scare them.
 
-## the memory hole, self-service
+give every indie and every little co-op a model that's good enough, free, runs on a gaming card, sounds confident. then count how many of them still go train the real alternative. public data. data you could open. a run someone could rebuild and argue with and throw out. that one is expensive and slow and it will come out worse at first, and now nobody has to bother, because a rebellion got handed out and it fits on a card you already own. you were supposed to get tired. it works.
 
-one more, because it's the creepiest and nobody says it. a git repo, a wiki page, a ledger — change a fact and you get a record. a diff. a date. a name. you can see what moved and who moved it.
+take the free one and that day you're on their setup. the way they chop language into pieces before any thinking starts — that's the "tokenizer," when you see the word — plus their defaults, their file formats, their habits. the house wins if you pay and the house wins if you don't. there is no other stadium. they bought the league, then comped your ticket so you'd quit asking where the other league was.
 
-a model has none of that. the knowledge is smeared across billions of numbers; you cannot diff last year's reality against this one. and every six, twelve months everybody chucks the old numbers for new ones over a few points on some benchmark. each batch quietly paints over the baseline — history, science, what counts as normal — no changelog, no before-and-after, and you delete the old one yourself to save the disk. nobody burned a book. you downloaded the new past and binned the old one to free up space. then thanked them for the upgrade.
+one more. this is the one that crawls, and almost nobody says it.
 
-none of this needs a dictator. that is the whole point. it needs a handful of companies with the only kitchens big enough — the capital, the power plants, the chips you need a government's blessing to buy — quietly deciding what a few billion people's main thinking tool is allowed to know. telling you "anyone can build" because the cake is a free download is the oldest trick there is. it's handing out free printing presses with the plates already welded in and calling it a free press.
+change a fact in a git repo, or a wiki, or a ledger, and you get a trail. what moved. when. whose name is on it. you can look at the before and be mad at a person.
 
-## so what do you actually do
+a model has none of that. the knowledge is smeared across billions of numbers. you cannot hold last year's reality up against this one. every six months, twelve if you're lucky, everybody chucks the old numbers because the new ones picked up a few points on a test the labs wrote for themselves. each batch quietly repaints the background. history, what counts as settled, what a normal answer sounds like. no changelog. and you delete the old file yourself, to get the disk space back. nobody burned a book. you downloaded the new past and binned the old one. then you thanked them for the upgrade.
 
-not crawl back to the paid API — that's the same rigged model plus a company reading your mail. you stop treating these things as oracles and start treating them as what they are.
+no dictator in the loop. that's why it holds. a handful of companies have the only kitchens big enough. the money, the power plants, and the chips you can't buy unless a government nods first. they decide, quietly, what the main thinking tool of a few billion people is allowed to know. "anyone can build," because the cake is a free download. oldest move there is. the state hands you free printing plates, already welded, and calls it a free press. you can pull the lever all day. it prints their edition. you will feel like a publisher.
 
-- a model is a parser you don't trust, not a source of truth. great at turning text into other text — summarize this, redraft that, sketch this code. it is not an encyclopedia and you have to quit using it like one.
-- keep the truth outside it. your facts, your notes, your records live somewhere you can read, version, and check — plain files, git, a database. the model works *on* that. it doesn't get to *be* it. every claim traces back to something you can open.
-- never run just one. run rivals — models from outfits that can't stand each other — and watch where they split. one model's smooth answer is one company's worldview in a lab coat. the fights between them are the only place real information hides.
-- and don't give them the word. "open weights" is not open source. say so, out loud, every time, until it's boring. before anyone borrows the good name, make them show the data, the recipe, the filters. no recipe, no "open." end of.
+don't crawl back to the paid box. same cake, plus a company reading your mail. worse seat. cameras stay on.
 
-as long as five companies own the only kitchens, pick what the model knows behind a locked door, and ship you nothing but the cooled cake — "open weights" is what it's been since the day they coined it. bait. a gorgeous piece of bait, cut by the guy running the most closed lab on earth, and you're clapping at the hook.
+treat it as a machine that chews text, because that's the job it can do. long doc in, shorter doc out. a redraft of a paragraph you already believe. an ugly first pass at some code. useful. the minute you go to it to find out what's true, you're asking the stadium for the score of a game it already played without you. keep your facts where you can read them. plain files, a git history, a database, notes, something with versions. the model works *on* that stuff. it doesn't get to *be* it. a claim that matters has to end at a thing you can open.
 
-there's one question the label was built to stop you asking. ask it anyway.
+and don't run just one. one smooth answer is one company in a lab coat. run a couple from outfits that can't stand each other. where they split, look. where they match, don't exhale. five kitchens, the same scraped web, the same lawyers in their heads. agreement is cheap when everybody ate the same meal.
+
+don't give them the word either. open weights is not open source. say it out loud every time until you're sick of it and so is everyone around you. anyone who wants the good name can show the data, the recipe, the filters. no recipe, no "open." end of.
+
+as long as those companies own the only kitchens, choose what the model knows behind a door you can't open, and ship you the cooled cake with a license on top — the phrase has been bait since the day they coined it. nice bait. cut by the guy running the most closed lab on earth, the week he lost a price war. you're clapping. cheap seat. the stadium they told you you'd walked out of.
+
+the label was built so you wouldn't ask one question.
+
+ask it anyway.
 
 **who decided the weights?**
