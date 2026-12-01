@@ -106,6 +106,16 @@ treat it as a machine that chews text. long doc in, shorter doc out. a redraft o
 
 and don't run just one. one smooth answer is one company in a lab coat. run a couple from outfits that can't stand each other. where they split, look. where they match, don't exhale. five kitchens, the same scraped web, the same lawyers in their heads.
 
+## the only safe cake shows its recipe
+
+and here's the part the safety crowd keeps stepping around.
+
+you cannot make a cake safe by licking the frosting. all the "alignment," all the red teams, all the refusals you can bolt on top — frosting. the thing that decides what the model believes, what it leaves off the map, which way it leans when the question is a fight, is the batter. the data. and you cannot check a batter you are not allowed to see.
+
+so every honest road to a safe model runs through the one door they keep locked: **open the data.** the whole pile that went in. the stuff they swept off the counter. the rules the graders followed. the recipe. then anyone can bake it again, hold this run against the last one, catch the poison, name what got left out, and argue with it in daylight. that is what "safe" means for every other thing that can hurt you — a drug, a bridge, a bank, a vote. show your work.
+
+open weights show you none of it. they hand you the cake and call the locked kitchen safety. it is exactly backwards. **a model you cannot audit cannot be safe — only obedient.** the only real answer to AI safety is open *data*. not open weights, not louder refusals, not a longer constitution nobody can check. the data, or it isn't safety, it's a taste test on a cake you were told not to question.
+
 ## say it out loud
 
 don't give them the word either. open weights is not open source. say it out loud every time until you're sick of it and so is everyone around you. anyone who wants the good name can show the data, the recipe, the filters. no recipe, no "open." end of.
