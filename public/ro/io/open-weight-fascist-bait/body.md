@@ -2,6 +2,8 @@
 
 > **tl;dr;** "open weights" is not open source. you download the baked cake and never the kitchen — the data, the filters, the people in the room who decided what it's allowed to say all stay locked up. running it local hides your prompts and changes nothing about whose head you're running. that's the perfect fascism: a freedom you can feel and cannot spend. who decided the weights?
 
+![](./assets/og.png)
+
 they keep telling you it's open.
 
 open source. forty years. you could read the code. see how the thing got built. change it. theirs pissed you off, you could start over and build your own. the *source* — the part you could actually look at — was the whole point.
